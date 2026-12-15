@@ -35,6 +35,6 @@ test.describe('GastroCore Lab - fluxos E2E', () => {
 
     await expect(dashboard.unidade('Unidade Industrial Metalmecânica')).toBeVisible();
     await expect(dashboard.unidade('Unidade Hospitalar São Lucas')).toHaveCount(0);
-    await expect(dashboard.unidade('Colégio Monteiro Lobato')).toHaveCount(0);
+    await expect(dashboard.unidade('Unidade Colégio Monteiro Lobato')).toHaveCount(0);
   });
 });
